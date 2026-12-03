@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid and Flexbox</title>
+
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .box {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        .items {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .items span {
+            background-color: orange;
+            padding: 15px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Grid and Flexbox</h1>
+
+    <div class="container">
+        <div class="box">
+            <h2>Grid Layout</h2>
+            <p>First Grid Column</p>
+        </div>
+
+        <div class="box">
+            <h2>Flexbox Layout</h2>
+
+            <div class="items">
+                <span>A</span>
+                <span>B</span>
+                <span>C</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
