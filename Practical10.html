@@ -1,0 +1,247 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lab 19-20: Accessible college student portal with semantic elements, labelled forms, alternative text and keyboard-friendly navigation.">
+<meta name="keywords" content="student portal, accessibility, semantic HTML, forms, keyboard navigation">
+<meta name="author" content="Department of Computer Science and Engineering">
+<title> Accessible College Student Portal by Angel Marwaha  </title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23065f46'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3ESP%3C/text%3E%3C/svg%3E">
+</head>
+<body topmargin="0" leftmargin="0" marginheight="0" marginwidth="0" bgcolor="#E3F2FD">
+ 
+<!-- Layout frame only (role="presentation"). Needs quirks mode: no DOCTYPE -->
+<table role="presentation" width="100%" border="1" cellspacing="0" cellpadding="2" bgcolor="#FFFFFF">
+ 
+  <!-- HEADER -->
+  <tr>
+    <td colspan="2" align="center" bgcolor="#BBDEFB">
+      <header>
+        <small><a href="#main" accesskey="s" title="Skip to main content (Alt+S)">Skip to main content</a></small>
+        <h3>College Student Portal - Accessible Version</h3>
+        <small>Department of <abbr title="Computer Science and Engineering">CSE</abbr> | Academic Year 2026-27 | Semester 5</small>
+      </header>
+    </td>
+  </tr>
+
+  <!-- NAVIGATION -->
+  <tr>
+    <td colspan="2" align="center" bgcolor="#E3F2FD">
+      <nav aria-label="Main menu">
+        <small>
+        <a href="#main" accesskey="h" title="Home (Alt+H)">Home</a> |
+        <a href="#timetable" accesskey="t" title="Timetable (Alt+T)">Timetable</a> |
+        <a href="#notices" accesskey="n" title="Notices (Alt+N)">Notices</a> |
+        <a href="#login" accesskey="l" title="Login (Alt+L)">Login</a> |
+        <a href="#feedback" accesskey="f" title="Feedback (Alt+F)">Feedback</a>
+        </small>
+      </nav>
+    </td>
+  </tr>
+ 
+  <!-- ROW 1: Welcome + Quick Access | Login -->
+  <tr valign="top">
+    <td width="60%">
+      <small>
+      <main id="main" tabindex="-1">
+        <section aria-labelledby="h-welcome">
+          <h4 id="h-welcome">Welcome to Your Portal</h4>
+          <figure>
+            <img width="150" height="45" alt="Banner reading Student Portal: Learn, Connect, Succeed" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 90'%3E%3Crect width='300' height='90' rx='8' fill='%23065f46'/%3E%3Ctext x='150' y='42' font-size='24' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EStudent Portal%3C/text%3E%3Ctext x='150' y='68' font-size='14' text-anchor='middle' fill='%23a7f3d0' font-family='Arial'%3ELearn. Connect. Succeed.%3C/text%3E%3C/svg%3E">
+          </figure>
+          Check classes, read notices and submit feedback. Press Tab to move between links, fields and buttons.<br>
+          Your next class today is Web Technologies at 9:00 AM in Room A-101.
+        </section>
+        <section aria-labelledby="h-quick">
+          <h4 id="h-quick">Quick Access</h4>
+          <button type="button" title="Open My Courses">My Courses</button>
+          <button type="button" title="Open Attendance">Attendance</button>
+          <button type="button" title="Open Exam Results">Results</button>
+          <button type="button" title="Open Library">Library</button>
+          <button type="button" title="Open Assignments">Assignments</button>
+          <button type="button" title="Open Fee Payment">Fee Payment</button>
+        </section>
+
+ 
+      </main>
+      </small>
+    </td>
+    <td width="40%">
+      <small>
+      <aside id="login">
+        <form aria-labelledby="h-login">
+          <fieldset>
+            <legend id="h-login">Student Login</legend>
+            <label for="roll">Roll Number (required)</label><br>
+            <input type="text" id="roll" name="roll" placeholder="e.g. 2026CSE101" title="Enter your roll number" aria-describedby="roll-hint" autocomplete="username" required aria-required="true"><br>
+            <small id="roll-hint">Format: year + branch + number</small>
+            <br><br>
+            <label for="pass">Password (required)</label><br>
+            <input type="password" id="pass" name="pass" placeholder="Enter password" title="Enter your password" autocomplete="current-password" required aria-required="true">
+            <br><br>
+            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td align="center"><button type="submit">Login</button></td>
+              </tr>
+            </table>
+          </fieldset>
+        </form>
+      </aside>
+      </small>
+    </td>
+  </tr>
+ 
+  <!-- ROW 2: Timetable | Feedback -->
+  <tr valign="top">
+    <td>
+      <small>
+      <section id="timetable" aria-labelledby="h-time">
+        <h4 id="h-time">Today's Timetable</h4>
+        <table width="100%" border="1" cellspacing="0" cellpadding="1">
+          <caption>Classes scheduled for today</caption>
+
+ 
+
+ 
+          <tr bgcolor="#BBDEFB"><th scope="col">Time</th><th scope="col">Subject</th><th scope="col">Room</th><th scope="col">Faculty</th></tr>
+          <tr><td><small>9:00 - 10:00</small></td><td><small>Web Technologies</small></td><td><small>A-101</small></td><td><small>Dr. Sharma</small></td></tr>
+          <tr><td><small>10:00 - 11:00</small></td><td><small>Data Structures</small></td><td><small>A-102</small></td><td><small>Prof. Singh</small></td></tr>
+          <tr><td><small>11:15 - 12:15</small></td><td><small>Database Systems</small></td><td><small>B-201</small></td><td><small>Dr. Kaur</small></td></tr>
+          <tr><td><small>1:00 - 3:00</small></td><td><small>HTML5 Lab</small></td><td><small>Lab 3</small></td><td><small>Prof. Gill</small></td></tr>
+          <tr><td><small>3:15 - 4:15</small></td><td><small>Computer Networks</small></td><td><small>B-202</small></td><td><small>Dr. Verma</small></td></tr>
+        </table>
+      </section>
+      </small>
+    </td>
+    <td>
+      <small>
+      <aside id="feedback">
+        <form aria-labelledby="h-feed">
+          <fieldset>
+            <legend id="h-feed">Course Feedback</legend>
+            <label for="fbroll">Roll Number</label><br>
+            <input type="text" id="fbroll" name="fbroll" placeholder="e.g. 2026CSE101" title="Enter your roll number">
+            <br>
+            <label for="course">Course</label><br>
+            <select id="course" name="course" title="Choose a course">
+              <option>Web Technologies</option>
+              <option>Data Structures</option>
+              <option>Database Systems</option>
+              <option>Computer Networks</option>
+            </select>
+            <br>
+            <label for="rating">Rating</label><br>
+            <select id="rating" name="rating" title="Choose a rating">
+              <option>Excellent</option>
+
+ 
+              <option>Good</option>
+              <option>Average</option>
+              <option>Poor</option>
+            </select>
+            <br>
+            <label for="comments">Comments</label><br>
+            <textarea id="comments" name="comments" rows="1" cols="24" placeholder="Write your feedback here" title="Write your feedback"></textarea>
+            <br>
+            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td align="center"><button type="submit">Submit Feedback</button></td>
+              </tr>
+            </table>
+          </fieldset>
+        </form>
+      </aside>
+      </small>
+    </td>
+  </tr>
+ 
+  <!-- ROW 3: Notices | Messages -->
+  <tr valign="top">
+    <td>
+      <small>
+      <section id="notices" aria-labelledby="h-notice">
+        <h4 id="h-notice">Notice Board</h4>
+        <ul>
+          <li>Mid-term examinations begin on 2 November.</li>
+          <li>Last date for fee payment is 30 October.</li>
+          <li>Register for the Tech Fest before 25 October.</li>
+          <li>Submit the HTML5 mini project by 10 January.</li>
+          <li>Library will remain closed on Sunday.</li>
+        </ul>
+      </section>
+      </small>
+    </td>
+    <td>
+      <small>
+      <aside aria-labelledby="h-status">
+        <h4 id="h-status">Status Messages</h4>
+        <p role="status">Success: Your attendance is 92%, above the required 75%.</p>
+
+ 
+        <p role="status">Warning: Library book is due in 2 days.</p>
+        <p role="alert">Error: Exam form not submitted. Please complete it today.</p>
+      </aside>
+      </small>
+    </td>
+  </tr>
+ 
+  <!-- ROW 4: Calendar | Accessibility features -->
+  <tr valign="top">
+    <td>
+      <small>
+      <section aria-labelledby="h-cal">
+        <h4 id="h-cal">Academic Calendar</h4>
+        <table width="100%" border="1" cellspacing="0" cellpadding="1">
+          <caption>Important academic dates</caption>
+          <tr bgcolor="#BBDEFB"><th scope="col">Event</th><th scope="col">Date</th><th scope="col">Status</th></tr>
+          <tr><td><small>Mid-term Exams</small></td><td><small>2 - 9 Nov</small></td><td><small>Upcoming</small></td></tr>
+          <tr><td><small>Tech Fest</small></td><td><small>20 Nov</small></td><td><small>Registration open</small></td></tr>
+          <tr><td><small>Project Submission</small></td><td><small>10 Jan</small></td><td><small>Pending</small></td></tr>
+          <tr><td><small>Final Exams</small></td><td><small>25 Jan</small></td><td><small>Scheduled</small></td></tr>
+        </table>
+      </section>
+      </small>
+    </td>
+    <td>
+      <small>
+      <aside aria-labelledby="h-access">
+        <h4 id="h-access">Accessibility Features</h4>
+        <ul>
+          <li>Skip link and Alt+key shortcuts</li>
+          <li>Labels and hints on every field</li>
+          <li>Alt text on all images</li>
+          <li>Table captions and headers</li>
+          <li>Status and alert messages for screen readers</li>
+        </ul>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility" title="Opens the MDN Accessibility guide">Accessibility Guide</a>
+      </aside>
+
+ 
+      </small>
+    </td>
+  </tr>
+ 
+  <!-- FOOTER -->
+  <tr>
+    <td colspan="2" align="center" bgcolor="#BBDEFB">
+      <footer>
+        <small>&copy; 2026 Department of CSE | help@college.edu | +91 00000 00000 | <a href="#main" accesskey="b" title="Back to top (Alt+B)">Back to top</a></small>
+      </footer>
+    </td>
+  </tr>
+ 
+</table>
+ 
+</body>
+</html>
+
+ 
+ 
+
+
+
+
+
+
+
+
