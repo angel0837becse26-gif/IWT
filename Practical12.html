@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>My Student Profile</title>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <style>
+       /* Element Selector */
+       body {
+           font-family: Arial, sans-serif;
+           background-color: #f3effb;
+           margin: 0;
+           padding: 0;
+           color: #444;
+       }
+       h1 {
+           color: #573b82;
+           text-align: center;
+           font-size: 36px;
+       }
+       p {
+           font-size: 16px;
+           line-height: 1.6;
+       }
+       /* Class Selector */
+       .profile-card {
+           background-color: white;
+           width: 65%;
+           margin: 40px auto;
+           padding: 30px;
+           border-radius: 15px;
+           box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+       }
+       .student-name {
+           color: #a05a9c;
+           font-size: 28px;
+           text-align: center;
+       }
+       .section-title {
+           color: #65458b;
+           border-bottom: 2px solid #d7c4ec;
+           padding-bottom: 8px;
+           margin-top: 25px;
+       }
+       /* ID Selector */
+       #college {
+           color: #b05b91;
+           font-weight: bold;
+           text-align: center;
+       }
+       /* Attribute Selector */
+       input[type="email"] {
+           border: 2px solid #b99bd8;
+           padding: 10px;
+           border-radius: 6px;
+           width: 90%;
+           background-color: #faf7ff;
+       }
+       /* Combined Selector */
+       .profile-card p {
+           color: #555;
+       }
+       /* Descendant Selector */
+       .skills li {
+           color: #75539a;
+           margin: 10px;
+       }
+       /* Specificity Demonstration */
+       p {
+           color: blue;
+       }
+       .highlight {
+           color: green;
+       }
+       #special {
+           color: red;
+       }
+       /* Hover Selector */
+       .profile-card:hover {
+           box-shadow: 0 6px 20px rgba(87,59,130,0.2);
+       }
+       /* Footer */
+       footer {
+           background-color: #573b82;
+           color: white;
+           text-align: center;
+           padding: 15px;
+           margin-top: 30px;
+       }
+       footer p {
+           color: white;
+       }
+   </style>
+</head>
+<body>
+   <!-- Main Profile Card -->
+   <div class="profile-card">
+       <h1>My Student Profile</h1>
+       <hr>
+       <h2 class="student-name">Angel Marwaha</h2>
+       <p id="college">
+           First Year Student | Chitkara University Punjab
+       </p>
+       <!-- Personal Information -->
+       <h2 class="section-title">Personal Information</h2>
+       <p><b>Course:</b> Bachelor of Engineering CSE</p>
+       <p><b>Semester:</b> First Semester</p>
+       <p><b>Roll Number:</b> 2610990837 </p>
+       <p><b>Email Address:</b></p>
+       <input type="email" value="angel0837.becse26@Chitkara.edu.in" readonly>
+       <!-- Skills -->
+       <h2 class="section-title">My Skills</h2>
+       <ul class="skills">
+           <li>HTML and CSS</li>
+           <li>C Programming</li>
+           <li>Communication Skills</li>
+           <li>Creative Thinking</li>
+       </ul>
+       <!-- Hobbies -->
+       <h2 class="section-title">My Hobbies</h2>
+       <p>Reading, Designing, Music and Learning New Things.</p>
+       <!-- Specificity Example -->
+       <h2 class="section-title">CSS Specificity Example</h2>
+       <p>This is a normal paragraph.</p>
+       <p class="highlight">
+           This paragraph uses a class selector.
+       </p>
+       <p class="highlight" id="special">
+           This paragraph uses an ID selector.
+       </p>
+   </div>
+   <!-- Footer -->
+   <footer>
+       <p>© 2026 My Student Profile | Created with HTML and CSS</p>
+   </footer>
+</body>
+</html>
